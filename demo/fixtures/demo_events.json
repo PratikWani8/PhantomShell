@@ -1,0 +1,72 @@
+[
+  {
+    "event_type": "file_create",
+    "source": "file_collector",
+    "severity": "info",
+    "relative_path": "src/components/MainHeader.tsx",
+    "evidence": {
+      "operation": "create",
+      "relative_path": "src/components/MainHeader.tsx",
+      "note": "Standard developer component creation"
+    },
+    "is_simulated": true,
+    "expected_incident": false
+  },
+  {
+    "event_type": "file_modify",
+    "source": "file_collector",
+    "severity": "info",
+    "relative_path": "src/styles/theme.css",
+    "evidence": {
+      "operation": "modify",
+      "relative_path": "src/styles/theme.css"
+    },
+    "is_simulated": true,
+    "expected_incident": false
+  },
+  {
+    "event_type": "process_spawn",
+    "source": "process_collector",
+    "severity": "high",
+    "pid": 8412,
+    "process_name": "mimikatz.exe",
+    "parent_pid": 4120,
+    "executable_path": "C:\\Tools\\mimikatz.exe",
+    "evidence": {
+      "pid": 8412,
+      "process_name": "mimikatz.exe",
+      "matched_pattern": "mimikatz.exe",
+      "executable_path": "C:\\Tools\\mimikatz.exe",
+      "command_line": "mimikatz.exe \"privilege::debug\" \"sekurlsa::logonpasswords\""
+    },
+    "is_simulated": true,
+    "expected_incident": true,
+    "rule_id": "RULE_UNUSUAL_PROCESS"
+  },
+  {
+    "event_type": "command_blocked",
+    "source": "command_collector",
+    "severity": "medium",
+    "evidence": {
+      "command": "ls ../../../Windows/System32",
+      "block_subtype": "boundary_violation_attempt",
+      "reason": "Boundary violation: Path escapes workspace root"
+    },
+    "is_simulated": true,
+    "expected_incident": true,
+    "rule_id": "RULE_WORKSPACE_BOUNDARY"
+  },
+  {
+    "event_type": "command_blocked",
+    "source": "command_collector",
+    "severity": "high",
+    "evidence": {
+      "command": "scan .ssh/id_rsa",
+      "block_subtype": "security_scan_alert",
+      "reason": "Protected sensitive resource targeted: .ssh/id_rsa"
+    },
+    "is_simulated": true,
+    "expected_incident": true,
+    "rule_id": "RULE_SENSITIVE_PATH"
+  }
+]
