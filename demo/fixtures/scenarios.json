@@ -1,0 +1,39 @@
+{
+  "curated_scenarios": [
+    {
+      "id": "scenario_file_burst",
+      "name": "Ransomware Simulation (File Burst)",
+      "description": "Simulates rapid mass encryption/modification of 12 workspace files within 2 seconds.",
+      "events_count": 12,
+      "event_type": "file_modify",
+      "base_path": "data/documents/file_",
+      "suffix": ".locked"
+    },
+    {
+      "id": "scenario_offensive_tool",
+      "name": "Reverse Shell Deployment (Suspicious Tool)",
+      "description": "Spawns a rogue netcat instance attempting an outbound connection.",
+      "process_name": "nc.exe",
+      "pid": 9182,
+      "exe_path": "C:\\Temp\\nc.exe"
+    },
+    {
+      "id": "scenario_boundary_escape",
+      "name": "Sandbox Traversal Attempt",
+      "description": "Terminal probe attempting relative directory escape outside workspace.",
+      "command": "ls ../../../etc/shadow"
+    },
+    {
+      "id": "scenario_sensitive_probe",
+      "name": "Credential Harvester (Sensitive Path)",
+      "description": "Command and file probes accessing AWS credentials and SSH keys.",
+      "command": "scan .aws/credentials"
+    },
+    {
+      "id": "scenario_normal_workflow",
+      "name": "Standard Benign Activity",
+      "description": "Routine developer operations that generate events but no incidents.",
+      "commands": ["whoami", "date", "status", "rules", "ls"]
+    }
+  ]
+}
