@@ -1,4 +1,4 @@
-<pre>
+<pre align="center">
   ____  _                 _              ____  _          _ _ 
  |  _ \| |__   __ _ _ __ | |_ ___  _ __ / ___|| |__   ___| | |
  | |_) | '_ \ / _` | '_ \| __/ _ \| '_ \\___ \| '_ \ / _ \ | |
@@ -12,11 +12,11 @@
 
 > **A Local-First Haunted Terminal and Deterministic Security Investigator Powered by Open-Weight AI**
 
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![React](https://img.shields.io/badge/React-18.3-61dafb.svg)](https://react.dev/)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-green.svg)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115%2B-009688.svg)](https://fastapi.tiangolo.com/)
-[![React](https://img.shields.io/badge/React-18.3-61dafb.svg)](https://react.dev/)
 [![Ollama](https://img.shields.io/badge/Ollama-phi4--mini-purple.svg)](https://ollama.ai/)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Local-First](https://img.shields.io/badge/Privacy-100%25_Local-brightgreen.svg)]()
 
 ---
